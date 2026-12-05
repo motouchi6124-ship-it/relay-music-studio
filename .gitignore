@@ -1,0 +1,23 @@
+# Local data: generated songs, voice profiles, logs, downloaded weights
+.relay_music/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.onnx
+
+# Secrets and machine-specific settings
+.env
+.env.*
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Audio outputs (demo files in docs/demo are tracked explicitly)
+*.wav
+release.zip
