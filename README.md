@@ -29,6 +29,7 @@ Original, lyric-free tracks made in this studio:
 
 | Track | Engine | Tempo / key | Length |
 |---|---|---|---|
+| **[Orchestral finale with choir pads](docs/demo/demo_finale_orchestral-choir_150bpm_D-minor_110s.mp3)** (featured) | ACE-Step 1.5 XL SFT, 75 steps | 150 BPM · D minor | 1:50 |
 | [Guitar-led anime OST](docs/demo/ost_ace_sft_guitar-led_176bpm_E-minor_105s.mp3) | ACE-Step 1.5 XL SFT | 176 BPM · E minor | 1:45 |
 | [Strings & piano](docs/demo/ost_ace_sft_strings-piano_172bpm_B-minor_115s.mp3) | ACE-Step 1.5 XL SFT | 172 BPM · B minor | 1:55 |
 | [Synth rock](docs/demo/ost_ace_turbo_synth-rock_188bpm_Fs-minor_100s.mp3) | ACE-Step 1.5 XL Turbo | 188 BPM · F♯ minor | 1:40 |
