@@ -1,0 +1,11 @@
+# Mel-Band RoFormer separator venv (Python 3.12). Install a CUDA build of PyTorch first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Versions below are the ones tested on Windows 11 + RTX 5090.
+numpy==2.2.6
+soundfile==0.13.1
+soxr==1.2.0
+PyYAML==6.0.4
+einops==0.8.2
+beartype==0.23.1
+rotary-embedding-torch==0.9.2
+librosa==1.0.1
