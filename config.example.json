@@ -1,0 +1,10 @@
+{
+  "comfy_path": "C:\\ComfyUI_windows_portable\\ComfyUI",
+  "data_dir": ".relay_music",
+  "seed_vc_dir": "",
+  "separator_python": "",
+  "openai_env": ".env.local",
+  "thumbnail_reference": "",
+  "artist_name": "Relay Music Studio",
+  "port": 8780
+}
